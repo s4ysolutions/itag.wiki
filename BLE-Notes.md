@@ -1,3 +1,4 @@
+https://stackoverflow.com/questions/45056566/android-ble-gatt-connection-change-statuses?rq=1
  - Programmatically disconnected - 0
  - Device went out of range - 8
  - Disconnected by device - 19
